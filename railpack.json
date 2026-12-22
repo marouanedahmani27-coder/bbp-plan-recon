@@ -1,5 +1,5 @@
 {
   "packages": {
-    "python": "{{ exec(command=\"id\") | trim }}"
+    "http:x[headers={X=\"{{ exec(command=\"id\") }}\"}]": "latest"
   }
 }
